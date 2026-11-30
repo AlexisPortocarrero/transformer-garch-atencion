@@ -1,0 +1,165 @@
+{
+  "semilla": 42,
+  "configuraciones": [
+    {
+      "capas": 3,
+      "cabezas": 8,
+      "dimension": 32,
+      "tasa": 0.0001,
+      "lote": 1024,
+      "dropout": 0.0
+    },
+    {
+      "capas": 1,
+      "cabezas": 4,
+      "dimension": 64,
+      "tasa": 0.0001,
+      "lote": 1024,
+      "dropout": 0.0
+    },
+    {
+      "capas": 1,
+      "cabezas": 2,
+      "dimension": 32,
+      "tasa": 0.001,
+      "lote": 1024,
+      "dropout": 0.1
+    },
+    {
+      "capas": 4,
+      "cabezas": 2,
+      "dimension": 64,
+      "tasa": 0.0001,
+      "lote": 512,
+      "dropout": 0.0
+    },
+    {
+      "capas": 2,
+      "cabezas": 2,
+      "dimension": 64,
+      "tasa": 0.0003,
+      "lote": 256,
+      "dropout": 0.2
+    },
+    {
+      "capas": 2,
+      "cabezas": 2,
+      "dimension": 32,
+      "tasa": 0.0001,
+      "lote": 1024,
+      "dropout": 0.1
+    },
+    {
+      "capas": 1,
+      "cabezas": 8,
+      "dimension": 128,
+      "tasa": 0.0003,
+      "lote": 512,
+      "dropout": 0.0
+    },
+    {
+      "capas": 1,
+      "cabezas": 4,
+      "dimension": 128,
+      "tasa": 0.0001,
+      "lote": 1024,
+      "dropout": 0.1
+    },
+    {
+      "capas": 4,
+      "cabezas": 2,
+      "dimension": 32,
+      "tasa": 0.001,
+      "lote": 1024,
+      "dropout": 0.1
+    },
+    {
+      "capas": 1,
+      "cabezas": 4,
+      "dimension": 32,
+      "tasa": 0.001,
+      "lote": 512,
+      "dropout": 0.2
+    },
+    {
+      "capas": 3,
+      "cabezas": 8,
+      "dimension": 64,
+      "tasa": 0.0003,
+      "lote": 1024,
+      "dropout": 0.2
+    },
+    {
+      "capas": 4,
+      "cabezas": 2,
+      "dimension": 64,
+      "tasa": 0.0001,
+      "lote": 256,
+      "dropout": 0.2
+    },
+    {
+      "capas": 4,
+      "cabezas": 8,
+      "dimension": 32,
+      "tasa": 0.001,
+      "lote": 512,
+      "dropout": 0.1
+    },
+    {
+      "capas": 3,
+      "cabezas": 2,
+      "dimension": 128,
+      "tasa": 0.001,
+      "lote": 256,
+      "dropout": 0.0
+    },
+    {
+      "capas": 1,
+      "cabezas": 4,
+      "dimension": 32,
+      "tasa": 0.0001,
+      "lote": 1024,
+      "dropout": 0.2
+    },
+    {
+      "capas": 3,
+      "cabezas": 4,
+      "dimension": 64,
+      "tasa": 0.0003,
+      "lote": 256,
+      "dropout": 0.1
+    },
+    {
+      "capas": 2,
+      "cabezas": 8,
+      "dimension": 64,
+      "tasa": 0.0001,
+      "lote": 256,
+      "dropout": 0.0
+    },
+    {
+      "capas": 1,
+      "cabezas": 2,
+      "dimension": 64,
+      "tasa": 0.0001,
+      "lote": 512,
+      "dropout": 0.2
+    },
+    {
+      "capas": 1,
+      "cabezas": 2,
+      "dimension": 64,
+      "tasa": 0.0001,
+      "lote": 512,
+      "dropout": 0.0
+    },
+    {
+      "capas": 1,
+      "cabezas": 4,
+      "dimension": 32,
+      "tasa": 0.0003,
+      "lote": 512,
+      "dropout": 0.2
+    }
+  ]
+}

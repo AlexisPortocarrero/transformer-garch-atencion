@@ -1,0 +1,8 @@
+indicador,significativa_h10,significativa_h20,significativa_h30,aceptada
+f1,False,False,False,False
+precision,False,False,False,False
+recall,False,False,False,False
+accuracy,False,False,False,False
+sharpe,False,False,False,False
+retorno_acumulado,False,False,False,False
+general,,,,False

@@ -1,0 +1,16 @@
+accion,tramo,barras,sin_SPY,sin_QQQ,sin_XLK,sin_alguno
+META,entrenamiento,202289,0,0,24,24
+META,va,43320,0,0,0,0
+META,vb,43680,0,0,0,0
+AMZN,entrenamiento,202290,0,0,24,24
+AMZN,va,43320,0,0,0,0
+AMZN,vb,43680,0,0,0,0
+GOOGL,entrenamiento,202290,0,0,24,24
+GOOGL,va,43320,0,0,0,0
+GOOGL,vb,43680,0,0,0,0
+NVDA,entrenamiento,202290,0,0,24,24
+NVDA,va,43320,0,0,0,0
+NVDA,vb,43680,0,0,0,0
+MSFT,entrenamiento,202290,0,0,24,24
+MSFT,va,43320,0,0,0,0
+MSFT,vb,43680,0,0,0,0

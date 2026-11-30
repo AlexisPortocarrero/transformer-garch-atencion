@@ -1,0 +1,3 @@
+  tests/test_garch.py::test_salida_alineada_con_cada_tramo_y_hash_en_el_manifiesto[test]
+  tests/test_garch.py::test_solo_la_barra_de_meta_tras_el_minuto_ausente_queda_sin_varianza
+584 passed, 27 skipped in 188.87s (0:03:08)

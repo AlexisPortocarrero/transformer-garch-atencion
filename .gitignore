@@ -1,0 +1,8 @@
+.env
+/data/
+.venv/
+__pycache__/
+registro.sqlite
+.pytest_cache/
+docs/entrega/
+docs/libro/*.pdf

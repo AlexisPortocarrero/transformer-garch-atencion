@@ -1,0 +1,23 @@
+{
+  "inicio": "2026-11-02T15:06:54-05:00",
+  "tramo": "validacion",
+  "commit": "4fe4c36875ed672ee3a68787d38764d2a37ed3ee+cambios",
+  "codigo_eval": {
+    "src/eval/analisis.py": "443849fe50486384ba3cf30c1390eef4d0d91c385e71f051a2b6b55f9a51c019",
+    "src/eval/datos.py": "535f426b3e95c25b1bd9404f0e3d4ed2277a0e6540f4f8594d48ad27895a6145",
+    "src/eval/evaluar.py": "14c4b3dc6b7ca7f0ee56cdd575f9f2b9a858a987a744a9bded63841d6b702500",
+    "src/eval/hipotesis.py": "046c6859d333d1310a089bd4f8d94834e187e2c461454b330feb449b277e63af",
+    "src/eval/indicadores.py": "b137fb6e89f6bf90630334ee0571a38cf56004aa038fa2c460281338183cbc23"
+  },
+  "dtb3": {
+    "archivo": "DTB3_2026-11-02.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3",
+    "fecha_descarga": "2026-11-02",
+    "sha256": "a28fbf5afa8b8676fe7ea5fac886198b0b3f02bbd79ea772f98227f6bdabb04a",
+    "bytes": 301521
+  },
+  "modelos": 135,
+  "estado": "completa",
+  "fin": "2026-11-02T15:08:16-05:00",
+  "metricas_sha256": "174812694404d70c5060f52b3953a9b0205dace7bba990217697c176025d68d5"
+}

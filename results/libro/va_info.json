@@ -1,0 +1,13 @@
+{
+  "filas": 1440,
+  "evaluables": 1440,
+  "combinaciones": 288,
+  "ensayos_esta_prueba": 2880,
+  "ensayos_totales": 6325,
+  "varianza_sr_va": 9.002879606926847,
+  "sr_referencia_dsr": 11.243283291962445,
+  "combinaciones_con_alguna_accion_que_cubre": 135,
+  "filas_que_cubren": 182,
+  "filas_retorno_positivo": 468,
+  "preseleccionadas": 0
+}

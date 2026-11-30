@@ -1,0 +1,7 @@
+simbolo,horizonte,tramo,puntaje,auc,muestras
+META,20,entrenamiento,g_varianza_en_t,0.5363997670905495,191730
+META,20,entrenamiento,rango_z_media_ventana,0.5349745673538135,191730
+META,20,entrenamiento,abs_retorno_media_ventana,0.5341068628093975,191730
+META,20,va,g_varianza_en_t,0.5482972901415044,41021
+META,20,va,rango_z_media_ventana,0.5463846637607116,41021
+META,20,va,abs_retorno_media_ventana,0.5455844470636034,41021
